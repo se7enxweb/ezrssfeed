@@ -1,7 +1,7 @@
 {
     "name": "brookinsconsulting/ezrssfeed",
-    "description": "eZ Publish Legacy extension which provides a a configurable rssfeed toolbar for displaying rssfeeds on your site. It also contains a rssfeed template operator for fetching rssfeeds into a template with eZ Publish Legacy. Great for reports!",
-    "type": "ezpublish-legacy-extension",
+    "description": "eZ Publish Legacy extension which provides a a configurable rssfeed toolbar for displaying rssfeeds on your site. It also contains a rssfeed template operator for fetching rssfeeds into a template with eZ Publish Legacy. Great for reports! Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "rss", "feed", "atom", "export", "template", "operator" ],
     "homepage": "https://github.com/brookinsconsulting/ezrssfeed",
     "license": "GPL-2.0+",
@@ -29,6 +29,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "ezrssfeed"
     }
 }

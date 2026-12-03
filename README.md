@@ -229,3 +229,5 @@ v1.0 ( 2005-02-13 )
 - Updated By: Brookins Consulting
 - Released By: Kristian Hole
 - Originally written by: Ole Morten Halvorsen
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

@@ -2,25 +2,22 @@
 /**
  * File containing the ezrssfeedInfo class.
  *
- * @copyright Copyright (C) 1999 - 2017 Brookins Consulting. All rights reserved.
- * @license http://www.gnu.org/licenses/gpl-2.0.txt GNU General Public License v2 (or any later version)
- * @version //autogentag//
- * @package ezrssfeed
+ * Copyright (C) brookinsconsulting; Copyright (C) 2026 7x
+ * @license see the LICENSE file
  */
+
 class ezrssfeedInfo
 {
-    static function info()
+    public static function info()
     {
-        return array(
-            'Name' => "<a href='http://projects.ez.no/ezrssfeed'>eZ RSS Feed</a>",
-            'Version' => "1.2",
-            'Copyright' => array( "Copyright (C) 1999 - 2017 <a href='http://brookinsconsulting.com'>Brookins Consulting</a>",
-                                  "Copyright (C) 2005 - 2017 <a href='http://ez.no/'>Kristian Hole</a>" ),
-                                  "Copyright (C) 2005 - 2017 <a href='http://ez.no/'>Ole Morten Halvorsen</a>" ),
-            'Author' => "Brookins Consulting, Kristian Hole and Ole Morten Halvorsen",
-            'License' => "GNU General Public License",
-            'info_url' => "http://github.com/brookinsconsulting/ezrssfeed"
-        );
+        return array( 'Name' => "ezrssfeed",
+                      'Version' => "1.2",
+                      'Official status' => "Community Project",
+                      'Copyright' => "Copyright (C) brookinsconsulting; Copyright (C) 2026 7x",
+                      'License' => "see the LICENSE file",
+                      'Info_url' => "https://github.com/se7enxweb/ezrssfeed"
+                      );
     }
 }
+
 ?>

@@ -3,6 +3,7 @@
     <metadata>
         <name>eZ RSS Feed</name>
         <version>1.2</version>
+        <status>community</status>
         <copyright>Copyright (C) 1999 - 2017 Brookins Consulting and Kristian Hole and Ole Morten Halvorsen</copyright>
         <license>GNU General Public License</license>
         <info_url>https://github.com/brookinsconsulting/ezrssfeed</info_url>
